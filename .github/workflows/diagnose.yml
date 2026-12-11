@@ -1,0 +1,36 @@
+name: Diagnose Howard Darwin Centennial Arena
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect Howard Darwin activities in the dataset
+        run: |
+          python3 - <<'EOF'
+          import json
+          import urllib.request
+
+          req = urllib.request.Request(
+              "https://data.ottrec.ca/export/latest.json",
+              headers={"User-Agent": "Mozilla/5.0"},
+          )
+          with urllib.request.urlopen(req, timeout=60) as resp:
+              data = json.load(resp)
+
+          urls = sorted({a["facilityUrl"] for a in data["activity"] if "howard-darwin" in a["facilityUrl"].lower()})
+          print("matching facility URLs:", urls)
+
+          known = {"public skate", "family skate", "adult skate 18+", "adult skate", "figure skate", "figure skate 6+"}
+
+          for u in urls:
+              matches = [a for a in data["activity"] if a["facilityUrl"] == u]
+              names = sorted({a["name"] for a in matches})
+              print(f"=== {u} ===")
+              print("all activity names:", names)
+              for a in matches:
+                  if a["name"] in known:
+                      print(" ", a["name"], a["weekday"], a["startTime"], "-", a["endTime"], a["startDate"], "to", a["endDate"], "eid=", a.get("exceptionsHtmlId"), "reservation=", a.get("reservationRequired"))
+          EOF
