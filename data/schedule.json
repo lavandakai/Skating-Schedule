@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:25:39+00:00",
+  "generated_at": "2026-12-19T16:13:37+00:00",
   "attribution": [
     "Compiled data © Patrick Gaskin. https://github.com/ottrec/scraper",
     "Facility information and schedules © City of Ottawa. https://ottawa.ca/en/recreation-and-parks/facilities/place-listing",
@@ -62,176 +62,6 @@
     }
   ],
   "sessions": [
-    {
-      "date": "2026-12-17",
-      "startTime": "09:00",
-      "endTime": "09:50",
-      "rink": "Minto Recreation Complex - Barrhaven",
-      "rinkShort": "Minto",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
-      "type": "Public Skating",
-      "reservationRequired": true
-    },
-    {
-      "date": "2026-12-17",
-      "startTime": "10:00",
-      "endTime": "10:50",
-      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
-      "rinkShort": "MacQuarrie",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-17",
-      "startTime": "10:00",
-      "endTime": "10:50",
-      "rink": "Minto Recreation Complex - Barrhaven",
-      "rinkShort": "Minto",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
-      "type": "Family Skating",
-      "reservationRequired": true
-    },
-    {
-      "date": "2026-12-17",
-      "startTime": "10:00",
-      "endTime": "10:50",
-      "rink": "Tom Brown Arena",
-      "rinkShort": "Tom Brown",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-17",
-      "startTime": "11:00",
-      "endTime": "11:50",
-      "rink": "Jim Durrell Recreation Centre",
-      "rinkShort": "Jim Durrell",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
-      "type": "Adult Skating (18+)",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-17",
-      "startTime": "11:00",
-      "endTime": "11:50",
-      "rink": "Bernard Grandmaître Arena",
-      "rinkShort": "Grandmaître",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-17",
-      "startTime": "12:00",
-      "endTime": "12:50",
-      "rink": "Jim Durrell Recreation Centre",
-      "rinkShort": "Jim Durrell",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-17",
-      "startTime": "12:00",
-      "endTime": "12:50",
-      "rink": "St-Laurent Complex",
-      "rinkShort": "St-Laurent",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
-      "type": "Adult Skating (18+)",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-17",
-      "startTime": "16:00",
-      "endTime": "16:50",
-      "rink": "St-Laurent Complex",
-      "rinkShort": "St-Laurent",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-17",
-      "startTime": "16:00",
-      "endTime": "16:50",
-      "rink": "Bernard Grandmaître Arena",
-      "rinkShort": "Grandmaître",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
-      "type": "Figure Skating",
-      "reservationRequired": true
-    },
-    {
-      "date": "2026-12-18",
-      "startTime": "12:00",
-      "endTime": "12:50",
-      "rink": "St-Laurent Complex",
-      "rinkShort": "St-Laurent",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
-      "type": "Adult Skating (18+)",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-18",
-      "startTime": "15:00",
-      "endTime": "15:50",
-      "rink": "Fred Barrett Arena",
-      "rinkShort": "Fred Barrett",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
-      "type": "Figure Skating",
-      "reservationRequired": true
-    },
-    {
-      "date": "2026-12-18",
-      "startTime": "19:00",
-      "endTime": "19:50",
-      "rink": "Fred Barrett Arena",
-      "rinkShort": "Fred Barrett",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-18",
-      "startTime": "19:00",
-      "endTime": "19:50",
-      "rink": "Howard Darwin Centennial Arena",
-      "rinkShort": "Howard Darwin",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
-      "type": "Family Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-18",
-      "startTime": "19:15",
-      "endTime": "20:05",
-      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
-      "rinkShort": "MacQuarrie",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-18",
-      "startTime": "20:00",
-      "endTime": "20:50",
-      "rink": "Howard Darwin Centennial Arena",
-      "rinkShort": "Howard Darwin",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
-      "type": "Figure Skating",
-      "reservationRequired": true
-    },
-    {
-      "date": "2026-12-18",
-      "startTime": "20:15",
-      "endTime": "21:05",
-      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
-      "rinkShort": "MacQuarrie",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
-      "type": "Figure Skating",
-      "reservationRequired": false
-    },
     {
       "date": "2026-12-19",
       "startTime": "14:00",
@@ -793,9 +623,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-04",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-01-07",
       "startTime": "10:00",
       "endTime": "10:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-07",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-08",
+      "startTime": "19:15",
+      "endTime": "20:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -823,6 +683,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-08",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-10",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-01-10",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -836,6 +716,26 @@
       "date": "2027-01-11",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-11",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-14",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -864,6 +764,26 @@
     },
     {
       "date": "2027-01-15",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-15",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-15",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -883,9 +803,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-17",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-01-18",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-18",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-21",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -914,6 +864,26 @@
     },
     {
       "date": "2027-01-22",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-22",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-22",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -933,9 +903,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-24",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-01-25",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-25",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-28",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -964,6 +964,26 @@
     },
     {
       "date": "2027-01-29",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-29",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-29",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -983,9 +1003,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-31",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-02-01",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-01",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-04",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -1014,6 +1064,26 @@
     },
     {
       "date": "2027-02-05",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-05",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-05",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1033,9 +1103,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-07",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-02-08",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-08",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-11",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -1064,6 +1164,26 @@
     },
     {
       "date": "2027-02-12",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-12",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-12",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1083,9 +1203,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-14",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-02-15",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-15",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-18",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -1114,6 +1264,26 @@
     },
     {
       "date": "2027-02-19",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-19",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-19",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1133,9 +1303,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-21",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-02-22",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-22",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-25",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -1164,6 +1364,26 @@
     },
     {
       "date": "2027-02-26",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-26",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-26",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1183,9 +1403,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-28",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-03-01",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-01",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-04",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -1214,6 +1464,26 @@
     },
     {
       "date": "2027-03-05",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-05",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-05",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1233,9 +1503,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-07",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-03-08",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-08",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-11",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -1264,6 +1564,26 @@
     },
     {
       "date": "2027-03-12",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-12",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-12",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1283,9 +1603,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-14",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-03-15",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-15",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-18",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -1314,6 +1664,26 @@
     },
     {
       "date": "2027-03-19",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-19",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-19",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1333,9 +1703,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-21",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-03-22",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-22",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-25",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -1364,6 +1764,26 @@
     },
     {
       "date": "2027-03-26",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-26",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-26",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1383,9 +1803,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-28",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-03-29",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-29",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-01",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -1414,6 +1864,26 @@
     },
     {
       "date": "2027-04-02",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-02",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-02",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1433,9 +1903,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-04-04",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-04-05",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-05",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-08",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -1464,6 +1964,26 @@
     },
     {
       "date": "2027-04-09",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-09",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-09",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1483,9 +2003,39 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-04-11",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
       "date": "2027-04-12",
       "startTime": "14:00",
       "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-12",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-15",
+      "startTime": "10:00",
+      "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
@@ -1514,6 +2064,126 @@
     },
     {
       "date": "2027-04-16",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-16",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-16",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-18",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-19",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-22",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-23",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-23",
+      "startTime": "20:15",
+      "endTime": "21:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Figure Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-25",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-26",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-29",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-30",
+      "startTime": "19:15",
+      "endTime": "20:05",
+      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
+      "rinkShort": "MacQuarrie",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-30",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
