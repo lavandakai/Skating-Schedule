@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:13:37+00:00",
+  "generated_at": "2026-12-21T20:33:32+00:00",
   "attribution": [
     "Compiled data © Patrick Gaskin. https://github.com/ottrec/scraper",
     "Facility information and schedules © City of Ottawa. https://ottawa.ca/en/recreation-and-parks/facilities/place-listing",
@@ -62,206 +62,6 @@
     }
   ],
   "sessions": [
-    {
-      "date": "2026-12-19",
-      "startTime": "14:00",
-      "endTime": "14:50",
-      "rink": "Tom Brown Arena",
-      "rinkShort": "Tom Brown",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
-      "type": "Family Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-19",
-      "startTime": "14:00",
-      "endTime": "14:50",
-      "rink": "Bernard Grandmaître Arena",
-      "rinkShort": "Grandmaître",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-19",
-      "startTime": "15:00",
-      "endTime": "15:50",
-      "rink": "Howard Darwin Centennial Arena",
-      "rinkShort": "Howard Darwin",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
-      "type": "Family Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-19",
-      "startTime": "15:00",
-      "endTime": "15:50",
-      "rink": "Tom Brown Arena",
-      "rinkShort": "Tom Brown",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-19",
-      "startTime": "15:00",
-      "endTime": "15:50",
-      "rink": "Bernard Grandmaître Arena",
-      "rinkShort": "Grandmaître",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
-      "type": "Figure Skating",
-      "reservationRequired": true
-    },
-    {
-      "date": "2026-12-19",
-      "startTime": "16:00",
-      "endTime": "16:50",
-      "rink": "Howard Darwin Centennial Arena",
-      "rinkShort": "Howard Darwin",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-19",
-      "startTime": "20:00",
-      "endTime": "20:50",
-      "rink": "Sandy Hill Arena",
-      "rinkShort": "Sandy Hill",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
-      "type": "Family Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-19",
-      "startTime": "21:00",
-      "endTime": "21:50",
-      "rink": "Sandy Hill Arena",
-      "rinkShort": "Sandy Hill",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-19",
-      "startTime": "22:00",
-      "endTime": "22:50",
-      "rink": "Sandy Hill Arena",
-      "rinkShort": "Sandy Hill",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
-      "type": "Figure Skating",
-      "reservationRequired": true
-    },
-    {
-      "date": "2026-12-20",
-      "startTime": "13:00",
-      "endTime": "13:50",
-      "rink": "Fred Barrett Arena",
-      "rinkShort": "Fred Barrett",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
-      "type": "Family Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-20",
-      "startTime": "13:00",
-      "endTime": "13:50",
-      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
-      "rinkShort": "MacQuarrie",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-20",
-      "startTime": "13:00",
-      "endTime": "13:50",
-      "rink": "Howard Darwin Centennial Arena",
-      "rinkShort": "Howard Darwin",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
-      "type": "Family Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-20",
-      "startTime": "14:00",
-      "endTime": "14:50",
-      "rink": "Fred Barrett Arena",
-      "rinkShort": "Fred Barrett",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-20",
-      "startTime": "14:00",
-      "endTime": "14:50",
-      "rink": "Howard Darwin Centennial Arena",
-      "rinkShort": "Howard Darwin",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-20",
-      "startTime": "14:15",
-      "endTime": "15:05",
-      "rink": "Jim Durrell Recreation Centre",
-      "rinkShort": "Jim Durrell",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
-      "type": "Family Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-20",
-      "startTime": "15:00",
-      "endTime": "15:50",
-      "rink": "Sandy Hill Arena",
-      "rinkShort": "Sandy Hill",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
-      "type": "Family Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-20",
-      "startTime": "15:15",
-      "endTime": "16:05",
-      "rink": "Jim Durrell Recreation Centre",
-      "rinkShort": "Jim Durrell",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-20",
-      "startTime": "16:00",
-      "endTime": "16:50",
-      "rink": "Sandy Hill Arena",
-      "rinkShort": "Sandy Hill",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-20",
-      "startTime": "16:00",
-      "endTime": "16:50",
-      "rink": "Minto Recreation Complex - Barrhaven",
-      "rinkShort": "Minto",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
-      "type": "Family Skating",
-      "reservationRequired": true
-    },
-    {
-      "date": "2026-12-20",
-      "startTime": "17:00",
-      "endTime": "17:50",
-      "rink": "Minto Recreation Complex - Barrhaven",
-      "rinkShort": "Minto",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
-      "type": "Public Skating",
-      "reservationRequired": true
-    },
     {
       "date": "2026-12-21",
       "startTime": "14:00",
@@ -633,6 +433,16 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-05",
+      "startTime": "10:15",
+      "endTime": "12:05",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-07",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -651,6 +461,26 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-01-08",
+      "startTime": "09:00",
+      "endTime": "09:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-08",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-01-08",
@@ -713,6 +543,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-10",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-10",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-11",
       "startTime": "14:00",
       "endTime": "14:50",
@@ -731,6 +581,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-01-12",
+      "startTime": "10:15",
+      "endTime": "12:05",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-01-14",
@@ -751,6 +611,26 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-01-15",
+      "startTime": "09:00",
+      "endTime": "09:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-15",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-01-15",
@@ -813,6 +693,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-17",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-17",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-18",
       "startTime": "14:00",
       "endTime": "14:50",
@@ -831,6 +731,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-01-19",
+      "startTime": "10:15",
+      "endTime": "12:05",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-01-21",
@@ -851,6 +761,26 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-01-22",
+      "startTime": "09:00",
+      "endTime": "09:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-22",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-01-22",
@@ -913,6 +843,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-24",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-24",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-25",
       "startTime": "14:00",
       "endTime": "14:50",
@@ -931,6 +881,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-01-26",
+      "startTime": "10:15",
+      "endTime": "12:05",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-01-28",
@@ -951,6 +911,26 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-01-29",
+      "startTime": "09:00",
+      "endTime": "09:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-29",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-01-29",
@@ -1013,6 +993,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-31",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-31",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-01",
       "startTime": "14:00",
       "endTime": "14:50",
@@ -1031,6 +1031,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-02",
+      "startTime": "10:15",
+      "endTime": "12:05",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-04",
@@ -1051,6 +1061,26 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-05",
+      "startTime": "09:00",
+      "endTime": "09:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-05",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-05",
@@ -1113,6 +1143,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-07",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-07",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-08",
       "startTime": "14:00",
       "endTime": "14:50",
@@ -1131,6 +1181,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-09",
+      "startTime": "10:15",
+      "endTime": "12:05",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-11",
@@ -1151,6 +1211,26 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-12",
+      "startTime": "09:00",
+      "endTime": "09:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-12",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-12",
@@ -1213,6 +1293,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-14",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-14",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-15",
       "startTime": "14:00",
       "endTime": "14:50",
@@ -1231,6 +1331,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-16",
+      "startTime": "10:15",
+      "endTime": "12:05",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-18",
@@ -1251,6 +1361,26 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-19",
+      "startTime": "09:00",
+      "endTime": "09:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-19",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-19",
@@ -1313,6 +1443,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-21",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-21",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-22",
       "startTime": "14:00",
       "endTime": "14:50",
@@ -1331,6 +1481,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-23",
+      "startTime": "10:15",
+      "endTime": "12:05",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-25",
@@ -1351,6 +1511,26 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-26",
+      "startTime": "09:00",
+      "endTime": "09:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-26",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-26",
@@ -1413,6 +1593,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-28",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-28",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-03-01",
       "startTime": "14:00",
       "endTime": "14:50",
@@ -1431,6 +1631,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-03-02",
+      "startTime": "10:15",
+      "endTime": "12:05",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-03-04",
@@ -1451,6 +1661,26 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-03-05",
+      "startTime": "09:00",
+      "endTime": "09:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-05",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-03-05",
@@ -1513,6 +1743,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-07",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-07",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-03-08",
       "startTime": "14:00",
       "endTime": "14:50",
@@ -1531,6 +1781,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-03-09",
+      "startTime": "10:15",
+      "endTime": "12:05",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-03-11",
@@ -1551,6 +1811,26 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-03-12",
+      "startTime": "09:00",
+      "endTime": "09:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-12",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-03-12",
@@ -1611,6 +1891,26 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-03-14",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Family Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-14",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Minto Recreation Complex - Barrhaven",
+      "rinkShort": "Minto",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+      "type": "Public Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-03-15",
