@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:23:23+00:00",
+  "generated_at": "2026-12-25T18:02:49+00:00",
   "attribution": [
     "Compiled data © Patrick Gaskin. https://github.com/ottrec/scraper",
     "Facility information and schedules © City of Ottawa. https://ottawa.ca/en/recreation-and-parks/facilities/place-listing",
@@ -40,8 +40,7 @@
       "name": "Howard Darwin Centennial Arena",
       "shortName": "Howard Darwin",
       "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
-      "status": "error",
-      "error": "No matching skating sessions found in the dataset"
+      "status": "ok"
     },
     {
       "name": "Tom Brown Arena",
@@ -63,76 +62,6 @@
     }
   ],
   "sessions": [
-    {
-      "date": "2026-12-23",
-      "startTime": "20:00",
-      "endTime": "20:50",
-      "rink": "Tom Brown Arena",
-      "rinkShort": "Tom Brown",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
-      "type": "Figure Skating",
-      "reservationRequired": true
-    },
-    {
-      "date": "2026-12-23",
-      "startTime": "21:00",
-      "endTime": "21:50",
-      "rink": "Tom Brown Arena",
-      "rinkShort": "Tom Brown",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
-      "type": "Adult Skating (18+)",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-24",
-      "startTime": "10:00",
-      "endTime": "10:50",
-      "rink": "Bob MacQuarrie Recreation Complex - Orleans",
-      "rinkShort": "MacQuarrie",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-24",
-      "startTime": "11:00",
-      "endTime": "11:50",
-      "rink": "Jim Durrell Recreation Centre",
-      "rinkShort": "Jim Durrell",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
-      "type": "Adult Skating (18+)",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-24",
-      "startTime": "11:00",
-      "endTime": "11:50",
-      "rink": "Bernard Grandmaître Arena",
-      "rinkShort": "Grandmaître",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-24",
-      "startTime": "12:00",
-      "endTime": "12:50",
-      "rink": "Jim Durrell Recreation Centre",
-      "rinkShort": "Jim Durrell",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-24",
-      "startTime": "16:00",
-      "endTime": "16:50",
-      "rink": "Bernard Grandmaître Arena",
-      "rinkShort": "Grandmaître",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
-      "type": "Figure Skating",
-      "reservationRequired": true
-    },
     {
       "date": "2026-12-25",
       "startTime": "15:00",
@@ -364,12 +293,92 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-02",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-02",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-02",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-02",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-02",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-03",
       "startTime": "13:00",
       "endTime": "13:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-03",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-03",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-03",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -404,6 +413,36 @@
       "reservationRequired": true
     },
     {
+      "date": "2027-01-05",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-05",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-06",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-07",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -420,6 +459,46 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-07",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-07",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-07",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-07",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -445,6 +524,26 @@
     },
     {
       "date": "2027-01-08",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-08",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-08",
       "startTime": "19:15",
       "endTime": "20:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -462,6 +561,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-01-08",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-01-08",
@@ -484,6 +593,66 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-09",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-09",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-09",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-09",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-09",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-09",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-10",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -500,6 +669,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-10",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-10",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-10",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-10",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-10",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -554,6 +773,36 @@
       "reservationRequired": true
     },
     {
+      "date": "2027-01-12",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-13",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-14",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -570,6 +819,46 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-14",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-14",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-14",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-14",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -595,6 +884,26 @@
     },
     {
       "date": "2027-01-15",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-15",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-15",
       "startTime": "19:15",
       "endTime": "20:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -612,6 +921,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-01-15",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-01-15",
@@ -634,6 +953,66 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-16",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-16",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-16",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-16",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-16",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-16",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-17",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -650,6 +1029,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-17",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-17",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-17",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-17",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-17",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -704,6 +1133,36 @@
       "reservationRequired": true
     },
     {
+      "date": "2027-01-19",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-19",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-20",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-21",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -720,6 +1179,46 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-21",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-21",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-21",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-21",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -745,6 +1244,26 @@
     },
     {
       "date": "2027-01-22",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-22",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-22",
       "startTime": "19:15",
       "endTime": "20:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -762,6 +1281,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-01-22",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-01-22",
@@ -784,6 +1313,66 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-23",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-23",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-23",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-23",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-23",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-23",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-24",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -800,6 +1389,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-24",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-24",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-24",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-24",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-24",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -854,6 +1493,36 @@
       "reservationRequired": true
     },
     {
+      "date": "2027-01-26",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-26",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-27",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-28",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -870,6 +1539,46 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-28",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-28",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-28",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-28",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -895,6 +1604,26 @@
     },
     {
       "date": "2027-01-29",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-29",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-29",
       "startTime": "19:15",
       "endTime": "20:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -912,6 +1641,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-01-29",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-01-29",
@@ -934,6 +1673,66 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-01-30",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-01-30",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-30",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-30",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-30",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-30",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-01-31",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -950,6 +1749,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-31",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-31",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-31",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-31",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-01-31",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1004,6 +1853,36 @@
       "reservationRequired": true
     },
     {
+      "date": "2027-02-02",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-02",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-03",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-04",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -1020,6 +1899,46 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-04",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-04",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-04",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-04",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1045,6 +1964,26 @@
     },
     {
       "date": "2027-02-05",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-05",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-05",
       "startTime": "19:15",
       "endTime": "20:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1062,6 +2001,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-05",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-05",
@@ -1084,6 +2033,66 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-06",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-06",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-06",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-06",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-06",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-06",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-07",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -1100,6 +2109,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-07",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-07",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-07",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-07",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-07",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1154,6 +2213,36 @@
       "reservationRequired": true
     },
     {
+      "date": "2027-02-09",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-09",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-10",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-11",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -1170,6 +2259,46 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-11",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-11",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-11",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-11",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1195,6 +2324,26 @@
     },
     {
       "date": "2027-02-12",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-12",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-12",
       "startTime": "19:15",
       "endTime": "20:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1212,6 +2361,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-12",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-12",
@@ -1234,6 +2393,66 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-13",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-13",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-13",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-13",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-13",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-13",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-14",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -1250,6 +2469,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-14",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-14",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-14",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-14",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-14",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1304,6 +2573,36 @@
       "reservationRequired": true
     },
     {
+      "date": "2027-02-16",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-16",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-17",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-18",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -1320,6 +2619,46 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-18",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-18",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-18",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-18",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1345,6 +2684,26 @@
     },
     {
       "date": "2027-02-19",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-19",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-19",
       "startTime": "19:15",
       "endTime": "20:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1362,6 +2721,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-19",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-19",
@@ -1384,6 +2753,66 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-20",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-20",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-20",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-20",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-20",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-20",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-21",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -1400,6 +2829,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-21",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-21",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-21",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-21",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-21",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1454,6 +2933,36 @@
       "reservationRequired": true
     },
     {
+      "date": "2027-02-23",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-23",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-24",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-25",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -1470,6 +2979,46 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-25",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-25",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-25",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-25",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1495,6 +3044,26 @@
     },
     {
       "date": "2027-02-26",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-26",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-26",
       "startTime": "19:15",
       "endTime": "20:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1512,6 +3081,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-02-26",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-02-26",
@@ -1534,6 +3113,66 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-02-27",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-02-27",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-27",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-27",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-27",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-27",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-02-28",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -1550,6 +3189,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-28",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-28",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-28",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-28",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-02-28",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1604,6 +3293,36 @@
       "reservationRequired": true
     },
     {
+      "date": "2027-03-02",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-02",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-03",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-03-04",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -1620,6 +3339,46 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-04",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-04",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-04",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-04",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1645,6 +3404,26 @@
     },
     {
       "date": "2027-03-05",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-05",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-05",
       "startTime": "19:15",
       "endTime": "20:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1662,6 +3441,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-03-05",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-03-05",
@@ -1684,6 +3473,66 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-06",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-06",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-06",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-06",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-06",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-06",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-03-07",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -1700,6 +3549,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-07",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-07",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-07",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-07",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-07",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1754,6 +3653,36 @@
       "reservationRequired": true
     },
     {
+      "date": "2027-03-09",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-09",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-10",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-03-11",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -1770,6 +3699,46 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-11",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-11",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-11",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-11",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1795,6 +3764,26 @@
     },
     {
       "date": "2027-03-12",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-12",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-12",
       "startTime": "19:15",
       "endTime": "20:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1812,6 +3801,16 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Public Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-03-12",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-03-12",
@@ -1834,6 +3833,66 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-13",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-13",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-13",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-13",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-13",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-13",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-03-14",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -1850,6 +3909,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-14",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-14",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-14",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "St-Laurent Complex",
+      "rinkShort": "St-Laurent",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-14",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-14",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1894,6 +4003,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-16",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-17",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-03-18",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -1910,6 +4039,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-18",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-18",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-18",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-19",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-19",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1935,6 +4114,16 @@
     },
     {
       "date": "2027-03-19",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-19",
       "startTime": "20:15",
       "endTime": "21:05",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
@@ -1954,6 +4143,66 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-20",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-20",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-20",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-20",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Howard Darwin Centennial Arena",
+      "rinkShort": "Howard Darwin",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-20",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-20",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-03-21",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -1970,6 +4219,36 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-21",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-21",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-21",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -1994,6 +4273,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-23",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-24",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-03-25",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -2010,6 +4309,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-25",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-25",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-25",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-26",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-26",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -2054,6 +4403,56 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-27",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-03-27",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-27",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-27",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-27",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-03-28",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -2070,6 +4469,36 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-28",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-28",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-28",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -2094,6 +4523,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-03-30",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-03-31",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-04-01",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -2110,6 +4559,56 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-01",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-01",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-04-01",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "rink": "Bernard Grandmaître Arena",
+      "rinkShort": "Grandmaître",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-02",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-04-02",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -2154,6 +4653,36 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-04-03",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-03",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-03",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-04-04",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -2170,6 +4699,36 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-04",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-04",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-04",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -2194,6 +4753,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-04-06",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-07",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-04-08",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -2210,6 +4789,36 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-08",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-09",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-04-09",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -2254,6 +4863,36 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-04-10",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-10",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-10",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-04-11",
       "startTime": "13:00",
       "endTime": "13:50",
@@ -2270,6 +4909,36 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-11",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-11",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-11",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -2294,6 +4963,26 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-04-13",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-14",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-04-15",
       "startTime": "10:00",
       "endTime": "10:50",
@@ -2310,6 +4999,36 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-15",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-16",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-04-16",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -2352,6 +5071,36 @@
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
       "type": "Figure Skating",
       "reservationRequired": false
+    },
+    {
+      "date": "2027-04-17",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-17",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-17",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
     },
     {
       "date": "2027-04-18",
@@ -2360,6 +5109,36 @@
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-18",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-18",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-18",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -2374,12 +5153,62 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-04-20",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-21",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-04-22",
       "startTime": "10:00",
       "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-22",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-23",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-04-23",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -2404,12 +5233,72 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-04-24",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-24",
+      "startTime": "21:00",
+      "endTime": "21:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-24",
+      "startTime": "22:00",
+      "endTime": "22:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-04-25",
       "startTime": "13:00",
       "endTime": "13:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-25",
+      "startTime": "14:00",
+      "endTime": "14:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-25",
+      "startTime": "15:15",
+      "endTime": "16:05",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-25",
+      "startTime": "16:00",
+      "endTime": "16:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
@@ -2424,12 +5313,62 @@
       "reservationRequired": false
     },
     {
+      "date": "2027-04-27",
+      "startTime": "17:00",
+      "endTime": "17:50",
+      "rink": "Sandy Hill Arena",
+      "rinkShort": "Sandy Hill",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-28",
+      "startTime": "20:00",
+      "endTime": "20:50",
+      "rink": "Tom Brown Arena",
+      "rinkShort": "Tom Brown",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
       "date": "2027-04-29",
       "startTime": "10:00",
       "endTime": "10:50",
       "rink": "Bob MacQuarrie Recreation Complex - Orleans",
       "rinkShort": "MacQuarrie",
       "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-29",
+      "startTime": "12:00",
+      "endTime": "12:50",
+      "rink": "Jim Durrell Recreation Centre",
+      "rinkShort": "Jim Durrell",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+      "type": "Public Skating",
+      "reservationRequired": false
+    },
+    {
+      "date": "2027-04-30",
+      "startTime": "15:00",
+      "endTime": "15:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+      "type": "Figure Skating",
+      "reservationRequired": true
+    },
+    {
+      "date": "2027-04-30",
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "rink": "Fred Barrett Arena",
+      "rinkShort": "Fred Barrett",
+      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
       "type": "Public Skating",
       "reservationRequired": false
     },
