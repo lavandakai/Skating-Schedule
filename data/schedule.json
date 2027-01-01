@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:13:30+00:00",
+  "generated_at": "2027-01-01T19:13:10+00:00",
   "attribution": [
     "Compiled data © Patrick Gaskin. https://github.com/ottrec/scraper",
     "Facility information and schedules © City of Ottawa. https://ottawa.ca/en/recreation-and-parks/facilities/place-listing",
@@ -62,26 +62,6 @@
     }
   ],
   "sessions": [
-    {
-      "date": "2026-12-31",
-      "startTime": "11:00",
-      "endTime": "11:50",
-      "rink": "Bernard Grandmaître Arena",
-      "rinkShort": "Grandmaître",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
-      "type": "Public Skating",
-      "reservationRequired": false
-    },
-    {
-      "date": "2026-12-31",
-      "startTime": "16:00",
-      "endTime": "16:50",
-      "rink": "Bernard Grandmaître Arena",
-      "rinkShort": "Grandmaître",
-      "rinkUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
-      "type": "Figure Skating",
-      "reservationRequired": true
-    },
     {
       "date": "2027-01-02",
       "startTime": "14:00",
